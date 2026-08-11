@@ -1,0 +1,15 @@
+{
+  "name": "rigAbletonLink",
+  "url": "https://github.com/rigkid/rigAbletonLink.git",
+  "ref": "main",
+  "version": "0.1.0",
+  "author": "Rigkid",
+  "license": "GPL-2.0-or-later",
+  "description": "Optional Ableton Link fulfillment — writes rig.music.clock / rig.music.transport. Leaf pack; GPLv2+ via Link SDK.",
+  "dependencies": [
+    "rigComponent"
+  ],
+  "include_paths": [
+    "src"
+  ]
+}

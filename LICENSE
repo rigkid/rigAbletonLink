@@ -1,0 +1,20 @@
+GNU GENERAL PUBLIC LICENSE
+Version 2, June 1991
+
+This pack links the Ableton Link SDK (GPLv2 or later, or Ableton commercial
+license). First-party RigKid sources in this pack are likewise released under
+GPL-2.0-or-later so the combined work is coherent.
+
+IMPORTANT LICENSE WALL
+----------------------
+Linking an application against this pack makes that application subject to the
+GPL unless you have a separate commercial Ableton Link license and restructure
+accordingly. Core RigKit remains MIT; this pack is an optional leaf — nothing
+in Kit depends on it. Apps must opt in via app.json.
+
+Ableton Link SDK: https://github.com/Ableton/link
+Commercial inquiries: link-devs@ableton.com
+
+Full GPLv2 text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+Copyright (c) 2026 Rigkid Contributors
