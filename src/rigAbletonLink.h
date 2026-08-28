@@ -1,8 +1,7 @@
 #pragma once
 
-#include <memory>
 #include <cstddef>
-
+#include <memory>
 #include "core/pack/IPack.h"
 
 namespace ableton {

@@ -1,7 +1,6 @@
 #pragma once
 
 #include <entt/entt.hpp>
-
 #include "core/U_core.h"
 
 class LinkApp : public rigkit::IApp {

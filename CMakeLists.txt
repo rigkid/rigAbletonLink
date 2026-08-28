@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-2.0-or-later
 # Optional leaf: Ableton Link SDK via FetchContent. Nothing in Kit depends on this.
-# Do not FetchContent_MakeAvailable(link) — Link's root CMake builds examples / ASIO SDK.
+# Do not FetchContent_MakeAvailable(link) - Link's root CMake builds examples / ASIO SDK.
 
 file(READ "${CMAKE_CURRENT_LIST_DIR}/pack.json" PACK_JSON)
 string(JSON PACK_NAME GET "${PACK_JSON}" name)
@@ -19,7 +19,7 @@ if(NOT TARGET rigComponent)
 endif()
 
 include(FetchContent)
-# Populate only — AbletonLinkConfig.cmake defines Ableton::Link (header + asio-standalone).
+# Populate only - AbletonLinkConfig.cmake defines Ableton::Link (header + asio-standalone).
 cmake_policy(SET CMP0169 OLD)
 FetchContent_Declare(
 	ableton_link
@@ -50,6 +50,6 @@ if(WIN32)
 	# Asio / Link need Winsock + IP helper; Ableton::Link is header-only so apps must see these.
 	target_link_libraries(${PACK_NAME} PUBLIC ws2_32 iphlpapi winmm)
 endif()
-# Link / Asio stay out of PUBLIC includes beyond Ableton::Link — pack .cpp only for rebuild cost.
+# Link / Asio stay out of PUBLIC includes beyond Ableton::Link - pack .cpp only for rebuild cost.
 
-message(STATUS "Configured pack: ${PACK_NAME} (Ableton Link leaf — GPLv2+; nothing depends on it)")
+message(STATUS "Configured pack: ${PACK_NAME} (Ableton Link leaf - GPLv2+; nothing depends on it)")

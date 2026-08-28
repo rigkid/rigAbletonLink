@@ -1,13 +1,13 @@
 #include "rigAbletonLink.h"
 
-#include <ableton/Link.hpp>
-#include <spdlog/spdlog.h>
-
+#include "core/pack/PackRegistry.h"
+#include "core/RigKitEngine.h"
+#include "ecs/MEcs.h"
 #include "CMusicClock.h"
 #include "CMusicTransport.h"
-#include "core/RigKitEngine.h"
-#include "core/pack/PackRegistry.h"
-#include "ecs/MEcs.h"
+
+#include <ableton/Link.hpp>
+#include <spdlog/spdlog.h>
 
 namespace rigkit {
 

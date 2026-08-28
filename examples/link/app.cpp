@@ -1,10 +1,7 @@
 #include "app.h"
 
-#include <cmath>
-#include <spdlog/spdlog.h>
-
-#include "core/RigKitEngine.h"
 #include "core/pack/MPack.h"
+#include "core/RigKitEngine.h"
 #include "packs/rigAbletonLink/src/rigAbletonLink.h"
 #include "packs/rigComponent/src/CMusicClock.h"
 #include "packs/rigComponent/src/CMusicTransport.h"
@@ -12,6 +9,9 @@
 #include "packs/rigComponent/src/rig.h"
 #include "packs/rigComponent/src/rigComponent.h"
 #include "packs/rigSystems/src/rigSystems.h"
+
+#include <cmath>
+#include <spdlog/spdlog.h>
 
 namespace {
 constexpr float kTwoPi = 6.28318530718f;
