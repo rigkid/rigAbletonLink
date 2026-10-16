@@ -7,7 +7,8 @@
   "license": "GPL-2.0-or-later",
   "description": "Optional Ableton Link fulfillment - writes rig.music.clock / rig.music.transport. Leaf pack; GPLv2+ via Link SDK.",
   "dependencies": [
-    "rigComponent"
+    "rigComponent",
+    "rigMusicComponent"
   ],
   "include_paths": [
     "src"

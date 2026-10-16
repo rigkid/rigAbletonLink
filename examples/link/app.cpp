@@ -3,11 +3,12 @@
 #include "core/RigKitEngine.h"
 #include "core/pack/MPack.h"
 #include "packs/rigAbletonLink/src/rigAbletonLink.h"
-#include "packs/rigComponent/src/CMusicClock.h"
-#include "packs/rigComponent/src/CMusicTransport.h"
 #include "packs/rigComponent/src/CTransform.h"
 #include "packs/rigComponent/src/rig.h"
 #include "packs/rigComponent/src/rigComponent.h"
+#include "packs/rigMusicComponent/src/CMusicClock.h"
+#include "packs/rigMusicComponent/src/CMusicTransport.h"
+#include "packs/rigMusicComponent/src/rigMusicComponent.h"
 #include "packs/rigSystems/src/rigSystems.h"
 
 #include <cmath>
@@ -27,6 +28,7 @@ void LinkApp::setup() {
 		return;
 	}
 	packs->registerPack(std::make_shared<rigkit::rigComponent>());
+	packs->registerPack(std::make_shared<rigkit::rigMusicComponent>());
 	packs->registerPack(std::make_shared<rigkit::rigSystems>());
 	packs->registerPack(std::make_shared<rigkit::rigAbletonLink>());
 	packs->initAll();

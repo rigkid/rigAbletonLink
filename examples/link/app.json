@@ -3,7 +3,11 @@
   "version": "0.1.0",
   "license": "GPL-2.0-or-later",
   "description": "Drive MusicClock / MusicTransport from Ableton Link",
-  "window": { "width": 640, "height": 360, "title": "rigAbletonLink - link" },
+  "window": {
+    "width": 640,
+    "height": 360,
+    "title": "rigAbletonLink - link"
+  },
   "dependencies": [
     {
       "name": "rigComponent",
@@ -18,6 +22,11 @@
     {
       "name": "rigAbletonLink",
       "url": "https://github.com/rigkid/rigAbletonLink.git",
+      "ref": "main"
+    },
+    {
+      "name": "rigMusicComponent",
+      "url": "https://github.com/rigkid/rigMusicComponent.git",
       "ref": "main"
     }
   ]

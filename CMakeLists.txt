@@ -38,11 +38,24 @@ if(NOT TARGET Ableton::Link)
 	include("${ableton_link_SOURCE_DIR}/AbletonLinkConfig.cmake")
 endif()
 
+if(NOT TARGET rigMusicComponent)
+	if(DEFINED RIGKIT_ROOT AND NOT RIGKIT_ROOT STREQUAL "")
+		set(_rigMusicComponent_dir "${RIGKIT_ROOT}/packs/rigMusicComponent")
+	else()
+		set(_rigMusicComponent_dir "${CMAKE_SOURCE_DIR}/packs/rigMusicComponent")
+	endif()
+	if(EXISTS "${_rigMusicComponent_dir}/CMakeLists.txt")
+		add_subdirectory("${_rigMusicComponent_dir}" "${CMAKE_BINARY_DIR}/packs/rigMusicComponent")
+	else()
+		message(FATAL_ERROR "rigAbletonLink requires rigMusicComponent under packs/rigMusicComponent")
+	endif()
+endif()
+
 add_library(${PACK_NAME} STATIC
 	src/rigAbletonLink.cpp
 	src/rigAbletonLink.h
 )
-target_link_libraries(${PACK_NAME} PUBLIC rigkit rigComponent Ableton::Link)
+target_link_libraries(${PACK_NAME} PUBLIC rigkit rigComponent rigMusicComponent Ableton::Link)
 target_include_directories(${PACK_NAME} PUBLIC
 	$<BUILD_INTERFACE:${CMAKE_CURRENT_LIST_DIR}/src>
 )
