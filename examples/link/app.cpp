@@ -1,7 +1,7 @@
 #include "app.h"
 
-#include "core/pack/MPack.h"
 #include "core/RigKitEngine.h"
+#include "core/pack/MPack.h"
 #include "packs/rigAbletonLink/src/rigAbletonLink.h"
 #include "packs/rigComponent/src/CMusicClock.h"
 #include "packs/rigComponent/src/CMusicTransport.h"
@@ -53,8 +53,8 @@ void LinkApp::setup() {
 	m_cx = static_cast<float>(window().width) * 0.5f;
 	m_cy = static_cast<float>(window().height) * 0.5f;
 	m_pulse = rig::makeCircle(*ecs, m_cx, m_cy, 72.f, rig::fill(0.22f, 0.78f, 0.55f), "link-pulse");
-	m_orbiter =
-		rig::makeCircle(*ecs, m_cx, m_cy - m_orbitR, 14.f, rig::fill(0.95f, 0.85f, 0.25f), "link-phase");
+	m_orbiter = rig::makeCircle(*ecs, m_cx, m_cy - m_orbitR, 14.f, rig::fill(0.95f, 0.85f, 0.25f),
+								"link-phase");
 
 	spdlog::info("link - entities ready; join a Link session (second instance or Link app)");
 }
